@@ -5,7 +5,6 @@ This is my understanding of the current process, hopefully John or Dan will corr
 
 1. The prospective member makes contact with the club, by either:
     A.  Filling out the "Prospective Members" form on the club website: https://ctc.org.nz/prospective-member. This captures Name, Email, Phone, Cell Phone, Address, and asks how they heard about CTC and has a freeform box with a prompt "Ask a specific question about the club. / Ask a specific question about a particular tramp, e.g., can you put me in touch with the leader? / Tell us a bit about yourself : e.g. your previous tramping , your reasons for wanting to join the club, trips you aspire to when you are a member."
-    ![[Pasted image 20240702192326.png]]
     The data captured by the form is emailed to the Membership Officer. It is not recorded in any database.
    
    B. Contacting the Membership Officer directly (probably via email, but maybe also Facebook, by phone or in person?).
@@ -17,7 +16,7 @@ This is my understanding of the current process, hopefully John or Dan will corr
 10. The list of membership applicants is submitted for approval to the committee via email. The committee votes to accept their membership (in my 6+ years on the committee I can't remember a time when a membership application wasn't accepted).
 11. The Membership Officer checks that the prospective members have paid by looking at payments into the bank account.
 12. Once the membership application has been approved by the committee, and the payment has been received, the Membership Officer creates a new account for the member by manually entering all of their details from the paper form into the club database.
-    . ![[Pasted image 20240702194950.png]]
+
 14. The new member receives a welcome email, and can log in to the club website to sign up for trips etc.
 15. The Membership Officer sends copies of every new newsletter to all prospective members who made contact within the last three months. The "Non Members" list on signup system is pruned periodically, but currently includes nearly 100 entries.
 
