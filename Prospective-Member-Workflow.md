@@ -59,3 +59,24 @@ Preference to keep with current system
 - Is there still value in having all membership applications "approved" by the committee, or could applications be approved by the membership Officer (and/or Club Captain)? Obviously changing this would require a change to the club rules and would need to be voted on at an AGM, but I think it is worth considering.
 General feeling that expediting approvals would be good, but need to keep in place the filter to stop inappropriate people joining. Perhaps have approval by club captain and membership officer (both required) - with an ability to escalate to the committee meeting if there are concerns.
 - In practice, we'd likely implement the new procedure in two phases, the first without online payments, with online payments added later.
+
+# Discussion 16/3/2025
+
+Alastair demoed a first cut implementation.
+
+Still need to:
+   - Add a "details" page to view prospective member contact details
+   - Add ability for leader to "verify" that a prospective member came on a trip and wasn't a complete wally, as a toggle in the triphub UI
+   - Once the member has sufficient days of verifcation (at least three days and at least two different trips) they get an email inviting them to submit their application, with a link to submit application.
+   - Membership Officer gets an email to say they've submitted application.
+   - Committee approves member once member has paid
+   - Button for membership officer to make them a full member
+   - Button for membership officer to "cancel" a prospective members membership
+
+## States for prospective member:
+  1. Unconfirmed (filled in form)
+  2. Confirmed (email confirmed)
+  3. Accepted (accepted by membership office as prospective, added to main table)
+  4. Rejected (rejected as spam)
+
+Once they have been accepted, they are added to the main membership table as `prospective` members with status `Active`. Need to make sure this doesn't break anything else.
