@@ -77,6 +77,8 @@ Still need to:
   1. Unconfirmed (filled in form)
   2. Confirmed (email confirmed)
   3. Accepted (accepted by membership office as prospective, added to main table)
+  4. Qualified (have done enough trips)
+  4. Submitted (have submitted an application, pending committee approval)
   4. Rejected (rejected as spam)
 
 Once they have been accepted, they are added to the main membership table as `prospective` members with status `Active`. Need to make sure this doesn't break anything else.
